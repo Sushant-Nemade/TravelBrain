@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "repository": "Sushant-Nemade/TravelBrain",
+  "source_sha": "a5c793ca3e912dbeb8405edfdfaef78017ead0ee",
+  "berlin_date": "2026-11-22",
+  "run_id": "45053667163",
+  "status": "no-safe-change",
+  "stages": [
+    {
+      "name": "baseline-unit-and-integration",
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "tests"
+      ],
+      "exit_code": 0,
+      "junit": {
+        "cases": 29,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 29
+      },
+      "evidence_sha256": "5cd6da407797ed453f909f8f37d3f69014751429c24acfff8bef6f469583ab6a"
+    },
+    {
+      "name": "baseline-integration",
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "tests/test_api.py"
+      ],
+      "exit_code": 0,
+      "junit": {
+        "cases": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "evidence_sha256": "f171e1da50505dcd7c6aaa72ee8eba03c18ea7d0edaf2e402b6b2c8b9e1aea3f"
+    },
+    {
+      "name": "red-regression",
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "tests/test_daily_20261122.py"
+      ],
+      "exit_code": 0,
+      "junit": {
+        "cases": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 2
+      },
+      "evidence_sha256": "939b8feb31193650065222ca0f55a2b2743112ca659e3bf31968a20fdec84da1"
+    }
+  ],
+  "model": {
+    "name": "Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "license": "Apache-2.0",
+    "paid_api_requests": 0
+  },
+  "policy": {
+    "human_merge_required": false,
+    "automatic_production_merge": true,
+    "max_repairs": 2,
+    "max_generation_calls": 7,
+    "per_call_token_limit": 1700,
+    "max_pipeline_seconds": 2700,
+    "independent_ci_required": true
+  },
+  "load": {
+    "repository": "Sushant-Nemade/TravelBrain",
+    "scope": "Owned local regression journeys; Docker network isolation is enforced by the controller, not this script",
+    "profile": "offline local itinerary API lifecycle",
+    "node": "tests/test_api.py::test_actual_api_lifecycle",
+    "requested_workflows": 1000,
+    "observed": 1000,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "concurrency": 1,
+    "duration_seconds": 27.650591812000016,
+    "cpu_process_seconds": 28.238465126,
+    "journey_p95_ms": 25.999999999999996,
+    "journey_p99_ms": 29.999999999999996,
+    "http_request_count": null,
+    "limitations": "Serial repeated regression journeys, NOT simultaneous users/browsers or a production capacity SLA. Test-defined mocks/fixtures remain in effect. HTTP requests are not independently counted.",
+    "passed": true
+  },
+  "queued_task": "Reject a negative truncate limit with ValueError instead of returning most of the text. Keep existing str(value) conversion and behavior for zero/positive limits. Fix only truncate; its return str(value)[:limit] currently has no negative guard.",
+  "detail": "The approved regression already passes; no source change is needed",
+  "duration_seconds": 340.620937104,
+  "generated_at_utc": "2026-11-22T18:17:51.976609+00:00",
+  "published_at_utc": "2026-11-22T18:18:05.290438+00:00",
+  "run_url": "https://github.com/Sushant-Nemade/TravelBrain/actions/runs/45053667163"
+}
