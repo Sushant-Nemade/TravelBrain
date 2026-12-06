@@ -2,10 +2,10 @@
 
 - Project: Sushant-Nemade/TravelBrain
 - Source SHA: `a5c793ca3e912dbeb8405edfdfaef78017ead0ee`
-- Berlin date: 2026-11-29
+- Berlin date: 2026-12-06
 - Outcome: **no-safe-change**
 - Detail: The approved regression already passes; no source change is needed
-- Evidence: https://github.com/Sushant-Nemade/TravelBrain/actions/runs/46298236932
+- Evidence: https://github.com/Sushant-Nemade/TravelBrain/actions/runs/47688749970
 - Proposed PR: none
 - Publication policy: authorized unattended merge only after independent CI and trusted eligibility checks.
 - A no-safe-change/rejected/blocked result is not a claimed improvement.
