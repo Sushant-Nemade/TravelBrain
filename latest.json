@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repository": "Sushant-Nemade/TravelBrain",
   "source_sha": "a5c793ca3e912dbeb8405edfdfaef78017ead0ee",
-  "berlin_date": "2026-12-06",
-  "run_id": "47688749970",
+  "berlin_date": "2026-12-13",
+  "run_id": "49056823157",
   "status": "no-safe-change",
   "stages": [
     {
@@ -22,7 +22,7 @@
         "skipped": 0,
         "passed": 29
       },
-      "evidence_sha256": "49404b787fa256c1ef291c21b6d3942888cbf8a9955042f08b2a4142b28295dd"
+      "evidence_sha256": "e82a3253f8c8cfa9f14e4d2e80708e3a7dc02cc9268c78e7e6c93bed9604405f"
     },
     {
       "name": "baseline-integration",
@@ -40,7 +40,7 @@
         "skipped": 0,
         "passed": 4
       },
-      "evidence_sha256": "b393f32dbe30e1846ac0b9b7a747cbe9b276021d93e2ed0c139c10f493e67c0d"
+      "evidence_sha256": "5712f28febcac3473dc1150f4fc220035e62215546ef8e9882e058d134e8327b"
     },
     {
       "name": "red-regression",
@@ -48,7 +48,7 @@
         "python",
         "-m",
         "pytest",
-        "tests/test_daily_20261206.py"
+        "tests/test_daily_20261213.py"
       ],
       "exit_code": 0,
       "junit": {
@@ -58,7 +58,7 @@
         "skipped": 0,
         "passed": 2
       },
-      "evidence_sha256": "dbeecb2800beffca715f3773df2c9d12c3559f8ff8fd0cb92846355616691963"
+      "evidence_sha256": "254e7703b8ec47dad284ed4f17539d0bc850967a1d85c78422d4d1958c69fcce"
     }
   ],
   "model": {
@@ -88,18 +88,18 @@
     "errors": 0,
     "skipped": 0,
     "concurrency": 1,
-    "duration_seconds": 27.288873946000002,
-    "cpu_process_seconds": 27.565562427,
-    "journey_p95_ms": 25.999999999999996,
-    "journey_p99_ms": 29.999999999999996,
+    "duration_seconds": 18.736596383000006,
+    "cpu_process_seconds": 19.200478109000002,
+    "journey_p95_ms": 18.000000000000004,
+    "journey_p99_ms": 21.01,
     "http_request_count": null,
     "limitations": "Serial repeated regression journeys, NOT simultaneous users/browsers or a production capacity SLA. Test-defined mocks/fixtures remain in effect. HTTP requests are not independently counted.",
     "passed": true
   },
   "queued_task": "Reject a negative truncate limit with ValueError instead of returning most of the text. Keep existing str(value) conversion and behavior for zero/positive limits. Fix only truncate; its return str(value)[:limit] currently has no negative guard.",
   "detail": "The approved regression already passes; no source change is needed",
-  "duration_seconds": 332.177906967,
-  "generated_at_utc": "2026-12-06T19:06:48.622896+00:00",
-  "published_at_utc": "2026-12-06T19:07:04.304315+00:00",
-  "run_url": "https://github.com/Sushant-Nemade/TravelBrain/actions/runs/47688749970"
+  "duration_seconds": 246.389525051,
+  "generated_at_utc": "2026-12-13T02:36:30.187463+00:00",
+  "published_at_utc": "2026-12-13T02:36:42.880442+00:00",
+  "run_url": "https://github.com/Sushant-Nemade/TravelBrain/actions/runs/49056823157"
 }
